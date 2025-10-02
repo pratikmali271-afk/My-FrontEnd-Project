@@ -1,0 +1,169 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#header{
+    height: 15%;
+    width: 100%;
+    background-color: white;
+    /* Header scroll nahi hoga */
+    position: fixed; 
+    display: flex;
+    align-items: center;
+    /* we don't need to write margine again and again */
+    justify-content: space-around;
+}
+#logo{
+    height: 70%;
+    margin: 25px;
+}
+#logo img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.text{
+    color: rgb(1, 1, 81);
+    
+    display: flex;
+}
+.text:hover{
+    color: rgb(92, 116, 222);
+}
+#contact{
+    
+    font-weight: 300;
+}
+.icon{
+    padding: 10px;
+    border-radius: 50%;
+}
+.icon:hover{
+    background-color: rgb(199, 231, 239);
+}
+#login{
+    display: flex;
+    padding: 10px;
+    border-radius: 50px;
+}
+#login:hover{
+    background-color: rgb(199, 231, 239);
+}
+#try{
+   background-color: green;
+   padding: 10px 20px;    /* (Top or bottom),(Rightt,left)*/
+   color: white;
+   border-radius: 5px;
+}
+#try:hover{
+   background-color: rgb(1, 65, 1);
+}
+/* Position fixed karne ke baad yeh header ke picche hide hoga */
+#fakeHeader{
+    height: 15%;
+    width: 100%;
+   
+    
+}
+#page1{
+    height: 85%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+#strip{
+    width: 100%;
+    height: 8%;
+    background-color: rgb(2, 2, 77);
+    display: flex;             /* make flex container */
+    justify-content: center;   /* center horizontally */
+    align-items: center;
+}
+#strip u{
+    font-weight: lighter;
+    margin: 20px;
+}
+#strip u:hover{
+    color: rgb(193, 193, 193);
+}
+#content{
+    width: 100%;
+    height: 76%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#box1{
+    width: 47%;
+    height: 90%;
+    background-color: rgb(255, 255, 255);
+}
+#box2{
+    width: 47%;
+    height: 90%;
+    background-color: rgb(255, 255, 255);
+}
+#heading{
+    width: 100%;
+    height: 16%;
+    background-color: rgb(255, 255, 255);
+    color: rgb(1, 1, 81);
+    display: flex;             /* make flex container */
+    justify-content: center;   /* center horizontally */
+    align-items: center;
+    bottom: 0;
+}
+#box1 h1{
+    font-weight: 600;
+    color: rgb(2, 2, 77);
+    font-size: 50px;
+    margin: 30px 10px;
+}
+#box1 p{
+    color: rgb(2, 2, 77);
+    margin: 15px;
+    margin: 30px 10px;
+}
+#btns{
+    display: flex;
+}
+#btn1{
+    text-align: center;
+    width: 23%;
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(35, 190, 242);
+    margin: 10px;
+    border-radius: 5px;
+}
+#btn1:hover{
+     background-color: rgb(5, 109, 143);
+}
+#btn2{
+    text-align: center;
+    margin: 10px;
+    width: 23%;
+    padding: 10px 20px;
+    color: rgb(18, 179, 233);
+    border: 1px solid rgb(14, 182, 238);
+    border-radius: 5px;
+}
+#btn2:hover{
+     background-color: rgb(200, 234, 245);
+     color: rgb(0, 72, 96);
+     border-color: rgb(0, 72, 96);;
+}
+#page2{
+    height: 85%;
+    width: 100%;
+    background-color: rgb(108, 178, 224);
+}
